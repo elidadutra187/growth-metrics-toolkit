@@ -85,8 +85,9 @@ growth-metrics-toolkit/
 │   ├── roas.py
 │   ├── funnel.py
 │   └── payback.py
-├── examples/
-├── tests/
+├── apps-script/meta-organic-content-automation/
+├── setup.py
+├── LICENSE
 └── README.md
 ```
 
