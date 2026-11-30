@@ -2,11 +2,10 @@ from setuptools import setup, find_packages
 
 setup(
     name="growth-metrics-toolkit",
-    version="1.0.0",
+    version="2.0.0",
     description="Essential quantitative metrics for data-driven marketing decisions",
     author="Elida Dutra",
-    author_email="elida@example.com",
-    url="https://github.com/elidadutra/growth-metrics-toolkit",
+    url="https://github.com/elidadutra187/growth-metrics-toolkit",
     packages=find_packages(),
     python_requires=">=3.9",
     classifiers=[

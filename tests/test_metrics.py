@@ -26,7 +26,13 @@ class MetricsTests(unittest.TestCase):
         self.assertGreater(result["confidence_interval"]["upper"], 3)
 
     def test_funnel(self):
-        result = analyze_funnel([{"name": "Visit", "count": 1000}, {"name": "Cart", "count": 100}, {"name": "Order", "count": 20}])
+        result = analyze_funnel(
+            [
+                {"name": "Visit", "count": 1000},
+                {"name": "Cart", "count": 100},
+                {"name": "Order", "count": 20},
+            ]
+        )
         self.assertEqual(result["overall_conversion"], 2)
         self.assertEqual(result["biggest_drop_off"]["stage"], "Cart")
         self.assertEqual(result["bottom_of_funnel"], 20)

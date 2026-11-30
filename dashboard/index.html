@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Laboratório local de métricas com dados fictícios e premissas explícitas.">
+  <title>Growth Metrics · Laboratório de cenários</title>
+  <link rel="stylesheet" href="style.css"><script src="dashboard.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#scenario">Pular para o cenário</a>
+<header><a href="https://github.com/elidadutra187/growth-metrics-toolkit">Élida Dutra <span>/ Engineering & Growth</span></a><span class="label">DADOS FICTÍCIOS · CÁLCULO LOCAL</span></header>
+<main>
+  <section class="intro"><p class="eyebrow">GROWTH METRICS TOOLKIT / 2.0</p><h1>Números claros.<br><span>Premissas visíveis.</span></h1><p>Explore um cenário de aquisição. Veja o que a receita informa — e quais custos ainda precisam entrar na conta.</p></section>
+  <div class="workspace">
+    <section class="panel" id="scenario" aria-labelledby="scenario-title"><div class="panel-title"><h2 id="scenario-title">Seu cenário</h2><button id="reset" type="button">Restaurar exemplo</button></div><p class="muted">Uma mesma moeda e um mesmo período em todos os campos.</p>
+      <form id="inputs">
+        <label>Receita atribuída <span>R$</span><input id="revenue" type="number" min="0" step="any" value="12000" required></label>
+        <label>Mídia e marketing <span>R$</span><input id="spend" type="number" min="0" step="any" value="3000" required></label>
+        <label>Custo de vendas <span>R$</span><input id="sales" type="number" min="0" step="any" value="1000" required></label>
+        <label>Novos clientes <span>pessoas</span><input id="customers" type="number" min="0" step="1" value="40" required></label>
+        <label>Margem bruta <span>%</span><input id="margin" type="number" min="0" max="100" step="any" value="45" required></label>
+        <label>Outros custos incluídos <span>R$</span><input id="fixed" type="number" min="0" step="any" value="500" required></label>
+      </form>
+      <p id="error" role="alert" hidden>Preencha todos os valores com números finitos e não negativos. Clientes deve ser inteiro e margem deve estar entre 0% e 100%.</p>
+    </section>
+    <section aria-labelledby="results-title"><h2 id="results-title" class="sr-only">Resultados do cenário</h2>
+      <div id="results" aria-live="polite" aria-atomic="true" class="cards">
+        <article><p>Custo de aquisição</p><output id="cac">—</output><small>(marketing + vendas) ÷ novos clientes</small></article>
+        <article><p>ROAS</p><output id="roas">—</output><small>Receita atribuída ÷ mídia e marketing</small></article>
+        <article class="wide"><p>Contribuição após custos incluídos</p><output id="contribution">—</output><small>Receita × margem − marketing − vendas − outros custos</small></article>
+      </div>
+      <article class="panel composition"><h3>Da receita à contribuição</h3><p class="muted">Percentuais relativos à receita. A barra visual limita a exibição a 100%; os valores preservam o cálculo.</p><div id="bars"></div></article>
+    </section>
+  </div>
+  <section class="notes"><h2>O que este cenário permite dizer</h2><div><article><h3>Receita é uma entrada</h3><p>ROAS mede receita atribuída. Margem, custos e qualidade da atribuição mudam a interpretação. Custos de vendas aparecem uma vez no cálculo de contribuição.</p></article><article><h3>Zero exige contexto</h3><p>Sem clientes, CAC é indefinido. Sem gasto, ROAS é indefinido. Uma contribuição positiva considera apenas os custos informados; não comprova lucro líquido.</p></article><article><h3>Compare com cuidado</h3><p>O exemplo não recomenda orçamento ou um benchmark universal. Para decidir, alinhe períodos, moeda, atribuição e coortes. A biblioteca Python documenta os demais cálculos.</p></article></div></section>
+</main>
+<footer><span>Exemplo fictício. Nenhum dado é enviado ou salvo.</span><a href="../README.md">Fórmulas e limitações ↗</a></footer>
+</body></html>
