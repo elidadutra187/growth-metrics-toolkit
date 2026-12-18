@@ -2,6 +2,14 @@
 
 Python calculators for acquisition costs, revenue LTV, advertising ratios, contribution-based payback and sequential funnels. A small, dependency-free library with explicit assumptions and fictional examples.
 
+## Explore the demo
+
+Open [the dashboard source](dashboard/index.html) locally to change fictional acquisition, revenue and funnel inputs. It is independent of a live store. The core library handles undefined metrics explicitly rather than presenting missing values as zero.
+
+**Try it:** clone the repository, run the tests, then open the dashboard using the instructions below. This is an educational companion to [Élida Dutra's commerce product showcase](https://github.com/elidadutra187/eluna-lab-showcase), not an analytics service.
+
+**Verification evidence** (18 December 2026): [Python tests — passed in verified run](https://github.com/elidadutra187/growth-metrics-toolkit/actions/runs/46422679016). This links a completed historical check, not a promise of current or production test coverage. [Current workflow runs](https://github.com/elidadutra187/growth-metrics-toolkit/actions).
+
 ## Run locally
 
 ```bash
