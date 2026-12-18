@@ -1,5 +1,8 @@
 # Growth Metrics Toolkit
 
+[![Python tests](https://github.com/elidadutra187/growth-metrics-toolkit/actions/workflows/python-tests.yml/badge.svg?branch=main)](https://github.com/elidadutra187/growth-metrics-toolkit/actions/workflows/python-tests.yml)
+
+
 Python calculators for acquisition costs, revenue LTV, advertising ratios, contribution-based payback and sequential funnels. A small, dependency-free library with explicit assumptions and fictional examples.
 
 ## Explore the demo
