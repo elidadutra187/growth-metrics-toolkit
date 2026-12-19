@@ -1,3 +1,5 @@
+![Growth Metrics Toolkit](profile-cover.svg)
+
 # Growth Metrics Toolkit
 
 [![Python tests](https://github.com/elidadutra187/growth-metrics-toolkit/actions/workflows/python-tests.yml/badge.svg?branch=main)](https://github.com/elidadutra187/growth-metrics-toolkit/actions/workflows/python-tests.yml)
